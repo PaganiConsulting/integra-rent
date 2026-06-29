@@ -13,7 +13,7 @@
   :root {
     --blu: #1f3b73;
     --blu-light: #2d55a8;
-    --gold: #c9a84c;
+    --accent: #4a7fcb;
     --bg: #f7f8fa;
     --white: #ffffff;
     --text: #1a1a2e;
@@ -61,13 +61,13 @@
     content: '';
     position: absolute;
     inset: 0;
-    background: radial-gradient(ellipse at 60% 40%, rgba(201,168,76,0.12) 0%, transparent 60%);
+    background: radial-gradient(ellipse at 60% 40%, rgba(74,127,203,0.15) 0%, transparent 60%);
     pointer-events: none;
   }
   .hero-tag {
     display: inline-block;
-    border: 1px solid rgba(201,168,76,0.5);
-    color: var(--gold);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: rgba(255,255,255,0.9);
     font-size: 12px;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -83,7 +83,7 @@
     max-width: 760px;
     margin: 0 auto 18px;
   }
-  .hero h1 span { color: var(--gold); }
+  .hero h1 span { color: var(--white); }
   .hero-sub {
     color: rgba(255,255,255,0.72);
     font-size: 15px;
@@ -110,7 +110,7 @@
     font-size: 11px;
     letter-spacing: 0.1em;
     text-transform: uppercase;
-    color: var(--gold);
+    color: var(--accent);
     font-weight: 700;
     margin-bottom: 6px;
   }
@@ -342,7 +342,7 @@
   }
   .profile-role {
     font-size: 12px;
-    color: var(--gold);
+    color: var(--accent);
     font-weight: 700;
     letter-spacing: 0.05em;
     text-transform: uppercase;
@@ -462,35 +462,12 @@
   <!-- SEGNALI -->
   <div class="section">
     <div class="section-label">Osservazioni</div>
-    <div class="section-title">Cinque segnali dall'analisi</div>
+    <div class="section-title">Tre segnali dall'analisi</div>
     <div class="accordion">
 
       <details open>
         <summary class="signal-header">
           <span class="signal-index">01</span>
-          <span class="signal-tag tag-red">🔴 Critico</span>
-          <span class="signal-title">Crescita ×9 senza struttura direzionale</span>
-          <span class="signal-chevron">▾</span>
-        </summary>
-        <div class="signal-body">
-          <p>
-            Integra Rent è passata da € 350K (2020) a € 3,1M (2025) con la stessa configurazione
-            di vertice: un unico socio che firma ogni decisione, dalla strategia alla gestione
-            quotidiana del magazzino. In cinque anni i ricavi si sono moltiplicati per nove.
-            L'organizzazione non ha tenuto il passo.
-          </p>
-          <div class="implication-box">
-            <div class="implication-label">Implicazione</div>
-            La ricerca in corso di un Direttore Operativo è la risposta diretta a questa
-            tensione: la capienza organizzativa del fondatore ha raggiunto il suo limite strutturale,
-            non quello commerciale.
-          </div>
-        </div>
-      </details>
-
-      <details>
-        <summary class="signal-header">
-          <span class="signal-index">02</span>
           <span class="signal-tag tag-amber">🟡 Rilevante</span>
           <span class="signal-title">Uno stabilimento che processa 2,45 milioni di pezzi/anno</span>
           <span class="signal-chevron">▾</span>
@@ -519,32 +496,7 @@
 
       <details>
         <summary class="signal-header">
-          <span class="signal-index">03</span>
-          <span class="signal-tag tag-amber">🟡 Rilevante</span>
-          <span class="signal-title">Tre entità societarie, un solo centro decisionale</span>
-          <span class="signal-chevron">▾</span>
-        </summary>
-        <div class="signal-body">
-          <p>
-            Integra Rent S.R.L. (capogruppo) controlla Integra Gest S.R.L. al 100% e detiene
-            una partecipazione in una terza entità. La P.IVA riportata sul sito aziendale
-            non coincide con quella della capogruppo: l'attività commerciale è formalmente
-            in capo alla controllata. La struttura è nata per aggiunta progressiva, senza
-            un disegno di governance originario.
-          </p>
-          <div class="implication-box">
-            <div class="implication-label">Implicazione</div>
-            La richiesta esplicita di "responsabile amministrativo e controllo di gestione"
-            nell'annuncio suggerisce che la governance tra le entità non è ancora strutturata.
-            Il Direttore Operativo dovrà operare in un perimetro societario non ancora definito
-            con precisione.
-          </div>
-        </div>
-      </details>
-
-      <details>
-        <summary class="signal-header">
-          <span class="signal-index">04</span>
+          <span class="signal-index">02</span>
           <span class="signal-tag tag-amber">🟡 Rilevante</span>
           <span class="signal-title">Stagionalità concentrata in due picchi annuali</span>
           <span class="signal-chevron">▾</span>
@@ -568,7 +520,7 @@
 
       <details>
         <summary class="signal-header">
-          <span class="signal-index">05</span>
+          <span class="signal-index">03</span>
           <span class="signal-tag tag-blue">🔵 Opportunità</span>
           <span class="signal-title">Posizionamento premium consolidato, canale B2B da strutturare</span>
           <span class="signal-chevron">▾</span>
@@ -619,7 +571,7 @@
         <li>Analisi dei flussi produttivi del magazzino e identificazione dei colli di bottiglia</li>
         <li>Strutturazione dei KPI di reparto (throughput, qualità, produttività per dipendente)</li>
         <li>Pianificazione della capacità per la gestione dei picchi stagionali</li>
-        <li>Supporto alla razionalizzazione della struttura societaria e al controllo di gestione</li>
+        <li>Supporto al controllo di gestione e alla misurazione delle performance per reparto</li>
         <li>Affiancamento nella definizione del perimetro del ruolo a regime</li>
       </ul>
     </div>
